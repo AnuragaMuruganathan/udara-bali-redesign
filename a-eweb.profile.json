@@ -1,0 +1,56 @@
+{
+  "site": "udara-bali",
+  "originalUrl": "https://www.udara-bali.com",
+  "originalDomain": "udara-bali.com",
+  "siteType": "single-page",
+  "industry": "wellness-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Forum",
+    "allowed": ["Forum"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#26B9D4", "#36838E"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 48,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#60 Typography-First Design"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "Inter-section spacing is zero and repeated-item grid gaps are capped at 5px; compact padding provides usable touch targets and readable measure.",
+    "The dealt name-as-monument direction is used without its pinned, blended or overlapping blueprint details because this brief prohibits overlays and pinned sections.",
+    "Original logo SVG, Forum typeface and original Udara photography only.",
+    "Whole-site typography was increased approximately 10–15%; preserve the larger body, navigation, controls, forms, headings and footer scale in later corrections."
+  ]
+}

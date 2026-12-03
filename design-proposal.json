@@ -1,0 +1,35 @@
+{
+  "site": "udara-bali",
+  "industry": "wellness-retreat",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#60 Typography-First Design"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Forum"],
+  "palette": ["#26B9D4", "#36838E", "#F3F6F4", "#253E42"],
+  "hero": "monumental Udara Bali wordmark above an oceanfront yoga photograph and compact booking panel with sound-dome arch crop",
+  "sections": [
+    "monument wordmark hero",
+    "portrait room with amenity index",
+    "interactive retreat package selector",
+    "three-scale yoga practice mosaic",
+    "paired Quantum Sound Dome apertures",
+    "water and stone wellness grid",
+    "restaurant shelf composition",
+    "Sunday Festival programme board",
+    "booking planner and contact",
+    "compact inverse wordmark footer"
+  ],
+  "motifs": ["semicircular Quantum Sound Dome aperture framing original photographs"],
+  "components": ["RetreatSelector", "BookingPlanner", "DomeImage", "MobileNavigation"],
+  "header": "sticky white bar, original SVG logo left, eight anchor links, cyan booking action",
+  "footer": "compact charcoal field with large Forum wordmark and equal-size navigation links",
+  "directionSeed": 344973652,
+  "adaptations": [
+    "Removed pinned story and all overlapping print or text compositions to honor the no-overlay requirement.",
+    "Reduced copy and padding to the client's compact full-screen section system.",
+    "Uses only original resort photography rather than dealt stock photographs."
+  ]
+}
